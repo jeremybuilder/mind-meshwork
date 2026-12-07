@@ -42,6 +42,7 @@ How I run my own setup, and what I learned building it: [Mind Meshwork on Jeremy
 
 ## Before you trust it
 
+- **Start with a security review.** As a good security practice, I recommend reviewing your private copy before connecting accounts, granting permissions, or adding real data. You can ask your AI to flag risks in the instructions, scripts, permissions, and data flows in read-only mode, without running anything. Verify its findings yourself, then test with fictional data and the minimum access needed. See the [security guide](https://github.com/jeremybuilder/mind-meshwork/blob/main/SECURITY.md).
 - **Keep your copy private.** The checks catch some mistakes; they do not make a public repo private or guarantee safety. See [SECURITY.md](SECURITY.md).
 - **Nothing runs on its own.** This starter has no workflows, no services and no connections. Each AI only does what you set up in that AI.
 - **Nothing comes back to me.** Your copy has no link to Jeremy Builds. I can't see your repo or your notes. GitHub and the AI services you connect have their own data practices, so check their settings before you store anything real.
