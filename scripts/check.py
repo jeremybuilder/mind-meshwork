@@ -15,6 +15,8 @@ import re
 import subprocess
 import sys
 
+from check_lifecycle import check_records
+
 # Fail: these should never be committed.
 BLOCK = [
     ("private key", re.compile(r"-----BEGIN [A-Z ]*PRIVATE KEY-----")),
@@ -49,7 +51,7 @@ def git_files(root):
     except (OSError, subprocess.CalledProcessError):
         return None
     names = [n.decode("utf-8", "surrogateescape") for n in out.split(b"\0") if n]
-    return [n for n in names if os.path.isfile(os.path.join(root, n))]
+    return [n for n in names if os.path.isfile(os.path.join(root, n)) or os.path.islink(os.path.join(root, n))]
 
 
 def files(root):
@@ -59,15 +61,35 @@ def files(root):
         return
     for d, dirs, names in os.walk(root):
         dirs[:] = [x for x in dirs if x not in SKIP_DIRS]
+        for name in list(dirs):
+            if os.path.islink(os.path.join(d, name)):
+                yield os.path.relpath(os.path.join(d, name), root).replace(os.sep, "/")
+                dirs.remove(name)
         for n in names:
             p = os.path.relpath(os.path.join(d, n), root).replace(os.sep, "/")
             yield p
 
 
+def safe_file(root, relative):
+    """Do not follow links to data outside (or inside) the repo."""
+    path = root
+    for part in relative.split("/"):
+        if part in ("", ".", ".."):
+            return False
+        path = os.path.join(path, part)
+        if os.path.islink(path):
+            return False
+    return os.path.isfile(path)
+
+
 def main():
     root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     fails, warns = [], []
+    lifecycle_documents = {}
     for p in sorted(files(root)):
+        if not safe_file(root, p):
+            fails.append((p, 0, "unsafe path or symbolic link; not read"))
+            continue
         if SECRET_FILES.search(p):
             fails.append((p, 0, "secret file type; remove it and rotate the secret"))
             continue
@@ -78,6 +100,8 @@ def main():
         except (UnicodeDecodeError, OSError):
             warns.append((p, 0, "could not read as text"))
             continue
+        if p.startswith("handoff/") and p.endswith(".md"):
+            lifecycle_documents[p] = text
         for i, line in enumerate(text.splitlines(), 1):
             for rule, rx in BLOCK:
                 if rx.search(line):
@@ -93,12 +117,13 @@ def main():
             missing = [h for h in HEADER if h not in head]
             if missing:
                 fails.append((p, 1, "header missing " + ", ".join(h[2:-1] for h in missing)))
+    fails.extend(check_records(lifecycle_documents))
     for p, i, rule in fails:
         print(f"FIX   {p}:{i}  {rule}")
     for p, i, rule in warns:
         print(f"CHECK {p}:{i}  {rule}")
     print(f"\n{len(fails)} to fix, {len(warns)} to check.")
-    print("Reminder: this can't see whether your repo is private. Check Settings on GitHub.")
+    print("Reminder: checks are structural only; verify privacy, pins, identity, authorization and actual delivery independently.")
     return 1 if fails else 0
 
 
