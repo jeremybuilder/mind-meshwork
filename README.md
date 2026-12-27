@@ -6,6 +6,8 @@ I use more than one AI. Each one forgot what the others knew, so I kept explaini
 
 This repository is a **starter**. It gives you the rules, the folders and the instructions to paste into each AI. It holds none of my memory, none of my agents and nothing about me beyond this credit. Your copy holds only what you put in it.
 
+**What’s new in 1.1:** optional [handoff lifecycle](protocols/handoff-lifecycle.md) records let you distinguish sending from pickup and completion, recover work across sessions, and handle failures without guessing. [See the fictional troubleshooting example](examples/lifecycle/README.md), [changelog](CHANGELOG.md) and [upgrade notes](UPGRADE.md).
+
 How I run my own setup, and what I learned building it: [Mind Meshwork on Jeremy Builds](https://jeremybuilds.com/mind-meshwork).
 
 ## How it works
@@ -30,6 +32,7 @@ How I run my own setup, and what I learned building it: [Mind Meshwork on Jeremy
 | [GETTING-STARTED.md](GETTING-STARTED.md) | The whole path, stage by stage, for you or an AI helping you |
 | [SECURITY.md](SECURITY.md) | What keeps your copy safe, and what doesn't |
 | [ADVANCED.md](ADVANCED.md) | Optional: a curator, asks between AIs, schedules, doorbells |
+| [Handoff lifecycle](protocols/handoff-lifecycle.md) | Optional v1.1 evidence, recovery and completion records |
 | `core/` | About you and your house rules. You fill these in |
 | `memory/` | Lasting facts, one per file |
 | `proposals/` | Where AIs suggest a change to memory |
