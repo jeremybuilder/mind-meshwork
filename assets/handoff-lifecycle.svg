@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="510" viewBox="0 0 1000 510" role="img" aria-labelledby="title desc">
+  <title id="title">Mind Meshwork: one ask, separate evidence</title><desc id="desc">Ask, planned dispatch, actual dispatch, pickup, work with optional checkpoint, reply or safe failure, and verified receipt. The human retains authority.</desc>
+  <rect width="1000" height="510" fill="#16191c" rx="18"/><text x="44" y="56" fill="#fff" font-family="system-ui,sans-serif" font-size="28" font-weight="700">ONE ASK. SEPARATE EVIDENCE.</text>
+  <text x="44" y="87" fill="#d1d5db" font-family="system-ui,sans-serif" font-size="16">A message is not a pickup. A pickup is not completion.</text>
+  <g font-family="system-ui,sans-serif" font-size="17" fill="#f9fafb" text-anchor="middle">
+  <g stroke="#41464d" fill="#25292d" stroke-width="2"><rect x="44" y="130" width="195" height="86" rx="12"/><rect x="282" y="130" width="195" height="86" rx="12"/><rect x="520" y="130" width="195" height="86" rx="12"/><rect x="758" y="130" width="195" height="86" rx="12"/><rect x="44" y="285" width="273" height="92" rx="12"/><rect x="365" y="285" width="273" height="92" rx="12"/><rect x="686" y="285" width="267" height="92" rx="12"/></g>
+  <text x="141.5" y="162" font-weight="700">ASK FILED</text><text x="141.5" y="189" font-size="14" fill="#d1d5db">Scope + owner</text>
+  <text x="379.5" y="162" font-weight="700">DISPATCH PLAN</text><text x="379.5" y="189" font-size="14" fill="#d1d5db">Pin exact ask</text>
+  <text x="617.5" y="162" font-weight="700">ACTUAL DISPATCH</text><text x="617.5" y="189" font-size="14" fill="#d1d5db">Sent / failed / uncertain</text>
+  <text x="855.5" y="162" font-weight="700">PICKUP</text><text x="855.5" y="189" font-size="14" fill="#d1d5db">Verify + claim once</text>
+  <text x="180.5" y="320" font-weight="700">WORK / CHECKPOINT</text><text x="180.5" y="348" font-size="14" fill="#d1d5db">Evidence, hold, owned next step</text>
+  <text x="501.5" y="320" font-weight="700">REPLY OR SAFE FAILURE</text><text x="501.5" y="348" font-size="14" fill="#d1d5db">Result, reason, exact version</text>
+  <text x="819.5" y="320" font-weight="700">VERIFIED RECEIPT</text><text x="819.5" y="348" font-size="14" fill="#d1d5db">Read back, do not re-ring</text>
+  </g><g stroke="#ff5454" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M239 173h40m-9-8 9 8-9 8M477 173h40m-9-8 9 8-9 8M715 173h40m-9-8 9 8-9 8M855 216v39H180v27m-8-9 8 9 8-9M317 331h45m-9-8 9 8-9 8M638 331h45m-9-8 9 8-9 8"/></g>
+  <rect x="44" y="421" width="909" height="50" rx="10" fill="#353031" stroke="#ff5454"/><text x="498.5" y="451" fill="#fff" font-family="system-ui,sans-serif" font-size="18" font-weight="700" text-anchor="middle">THE HUMAN RETAINS DECISION RIGHTS AT EVERY STEP</text>
+</svg>

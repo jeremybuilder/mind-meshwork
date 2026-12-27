@@ -72,7 +72,7 @@ Notes in `activity/inbox/` are awareness: *this happened*. Lasting facts and dec
 
 A handoff never grants permission. Anything that spends money, sends a message, deletes data or posts publicly still needs your yes in that AI's own chat.
 
-**Done when:** one AI's ask gets a reply on the reply path, and nothing else happened.
+**Done when:** one AI's ask gets a reply on the reply path, and nothing else happened. For a second optional exercise, use the [v1.1 fictional troubleshooting example](examples/lifecycle/README.md) to test the separate pickup, holder/checkpoint, safe failure and verified receipt records.
 
 ## Stage 5: rule changes with a second pair of eyes
 
