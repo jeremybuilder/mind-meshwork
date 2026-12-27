@@ -12,7 +12,7 @@ Plain steps any AI can follow. Use them whenever the owner asks you to log, file
 3. **Pick the place.**
    - Something that happened: `activity/inbox/`.
    - A lasting fact or decision: `proposals/`.
-   - An ask for another AI: `handoff/<lane>/`.
+   - An ask for another AI: `handoff/<lane>/`. For advanced evidence, use the optional typed lifecycle format in `protocols/handoff-lifecycle.md`; never mistake a dispatch record or checkpoint for a new ask.
 4. **Name it** as the folder's README says, and start it with the header from `memory/README.md`.
 5. **Write it plainly.** What happened, why, what changed, what's next. Keep out everything on the "Never file these" list in `SKILL.md`.
 6. **Check it.** If you can, run `python3 scripts/check.py`. Fix anything it flags.
