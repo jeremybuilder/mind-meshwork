@@ -21,3 +21,7 @@ The receiver checks the owner's authorisation and the relevant context. If revie
 Share only the context each recipient, including any delegate, needs and is authorised to see. If the receiving AI has a team, it may delegate within that same scope, using only access and data the owner has approved. The receiving AI is responsible for checking the work and filing one combined reply. Delegating does not grant new access or permission.
 
 AIs without a check-in schedule or a connected notification route won't see a handoff until you open them. See [ADVANCED.md](../ADVANCED.md) for ways to get their attention sooner.
+
+## Optional v1.1 lifecycle
+
+The simple format above remains supported. When work needs reliable delivery, independent troubleshooting, or ownership transfer, use the [typed lifecycle records](../protocols/handoff-lifecycle.md). Only start the authorized work after independently checking the owner’s direct request and current scope. Record the actual result or safe reason, and verify the returned version. A hold, pickup or dispatch is not completion. Existing records should not be rewritten.
