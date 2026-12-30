@@ -10,6 +10,8 @@ This repository is a **starter**. It gives you the rules, the folders and the in
 
 How I run my own setup, and what I learned building it: [Mind Meshwork on Jeremy Builds](https://jeremybuilds.com/mind-meshwork).
 
+[How I got 3 AI assistants to work together using one GitHub repo](https://x.com/JeremyBuildz/status/2138290232315252923) — the article on X.
+
 ## How it works
 
 - **One record.** A private repo with a few folders: who you are, how you like things done, what has been decided, and what happened today.
